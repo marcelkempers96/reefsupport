@@ -20,7 +20,15 @@ Before posting, the text is checked against the accuracy rules in `CLAUDE.md` (r
 
 See the queue without posting anything: `npm run linkedin:preview`
 
-## One-time setup (about 15 minutes)
+## Quick setup from a phone (no computer needed)
+
+1. https://www.linkedin.com/developers/apps > Create app, linked to the Reef Support page.
+2. Products tab: request **Share on LinkedIn** and **Sign In with LinkedIn using OpenID Connect**.
+3. Open https://www.linkedin.com/developers/tools/oauth/token-generator, pick the app, tick `openid`, `profile` and `w_member_social`, generate, and copy the token.
+4. GitHub repo > Settings > Secrets and variables > Actions > New repository secret: name `LINKEDIN_ACCESS_TOKEN`, value the token. `LINKEDIN_AUTHOR` is optional: without it the bot posts as the person who owns the token.
+5. Merge to `main`.
+
+## One-time setup with a computer (about 15 minutes)
 
 1. Create an app at https://www.linkedin.com/developers/apps. LinkedIn asks for a company page to link it to: pick the Reef Support page.
 2. On the app's **Products** tab add **Share on LinkedIn** and **Sign In with LinkedIn using OpenID Connect**. Both are self-serve and approved at once.

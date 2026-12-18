@@ -165,7 +165,7 @@ function headers(extra = {}) {
 }
 async function fail(res, what) {
   const body = await res.text();
-  const hint = res.status === 401 ? ' The access token is missing or expired (they last 60 days): run `npm run linkedin:auth` and update the LINKEDIN_ACCESS_TOKEN secret.' : '';
+  const hint = res.status === 401 ? ' The access token is missing or expired (they last 60 days): generate a new one (Token generator in the LinkedIn developer portal, or `npm run linkedin:auth`) and update the LINKEDIN_ACCESS_TOKEN secret.' : '';
   throw new Error(`${what} failed: HTTP ${res.status} ${body}${hint}`);
 }
 
@@ -182,9 +182,17 @@ async function uploadImage(file, author) {
   return value.image;
 }
 
+// Without LINKEDIN_AUTHOR, post as the person the token belongs to (needs the openid and profile scopes).
+async function resolveAuthor() {
+  if (process.env.LINKEDIN_AUTHOR) return process.env.LINKEDIN_AUTHOR;
+  const res = await fetch('https://api.linkedin.com/v2/userinfo', { headers: { Authorization: `Bearer ${process.env.LINKEDIN_ACCESS_TOKEN}` } });
+  if (!res.ok) await fail(res, 'Looking up the token owner (tick openid and profile when generating the token, or set LINKEDIN_AUTHOR)');
+  return `urn:li:person:${(await res.json()).sub}`;
+}
+
 async function publish(item) {
-  const author = process.env.LINKEDIN_AUTHOR;
-  if (!process.env.LINKEDIN_ACCESS_TOKEN || !author) throw new Error('Set LINKEDIN_ACCESS_TOKEN and LINKEDIN_AUTHOR (see scripts/linkedin/README.md).');
+  if (!process.env.LINKEDIN_ACCESS_TOKEN) throw new Error('Set the LINKEDIN_ACCESS_TOKEN secret (see scripts/linkedin/README.md).');
+  const author = await resolveAuthor();
   const post = {
     author,
     commentary: commentary(item),
