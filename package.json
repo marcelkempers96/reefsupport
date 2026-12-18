@@ -8,7 +8,10 @@
     "build": "astro check && astro build && pagefind --site dist",
     "preview": "astro preview",
     "check:names": "! grep -riE \"marimap|marisight|marispot|marifield|reef ranger|travel\\.reef|carmabi|stinapa|stenapa|belize|seven countries\" src public",
-    "og": "node scripts/og.mjs"
+    "og": "node scripts/og.mjs",
+    "linkedin:preview": "node scripts/linkedin/post.mjs --preview",
+    "linkedin:post": "node scripts/linkedin/post.mjs",
+    "linkedin:auth": "node scripts/linkedin/auth.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.7.4",
