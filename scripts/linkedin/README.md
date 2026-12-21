@@ -1,6 +1,6 @@
 # LinkedIn auto-poster
 
-Posts everything published on reef.support to LinkedIn, one post per run, through LinkedIn's official API. It is free: the LinkedIn API costs nothing and the GitHub Action takes a few seconds per run. It does not use browser automation or scraping, which break LinkedIn's terms and get accounts restricted.
+Posts everything published on reef.support to a LinkedIn company page, one post per run, through LinkedIn's official API. It is free: the LinkedIn API costs nothing and the GitHub Action takes a few seconds per run. It does not use browser automation or scraping, which break LinkedIn's terms and get accounts restricted.
 
 ## What it posts, in this order
 
@@ -20,30 +20,21 @@ Before posting, the text is checked against the accuracy rules in `CLAUDE.md` (r
 
 See the queue without posting anything: `npm run linkedin:preview`
 
-## Quick setup from a phone (no computer needed)
+## Setup: posting as the company page
 
-1. https://www.linkedin.com/developers/apps > Create app, linked to the Reef Support page.
-2. Products tab: request **Share on LinkedIn** and **Sign In with LinkedIn using OpenID Connect**.
-3. Open https://www.linkedin.com/developers/tools/oauth/token-generator, pick the app, tick `openid`, `profile` and `w_member_social`, generate, and copy the token.
-4. GitHub repo > Settings > Secrets and variables > Actions > New repository secret: name `LINKEDIN_ACCESS_TOKEN`, value the token. `LINKEDIN_AUTHOR` is optional: without it the bot posts as the person who owns the token.
-5. Merge into the default branch (currently `claude/gallant-archimedes-2ikih8`).
+The bot only posts as a LinkedIn company page and refuses a personal profile (owner instruction, Dec 2026). Posting as a page needs LinkedIn's **Community Management API**, which is free but reviewed by LinkedIn first (days to a few weeks).
 
-## One-time setup with a computer (about 15 minutes)
+1. At https://www.linkedin.com/developers/apps create an app linked to the company page, and have a page admin verify it (app **Settings** tab, **Verify**). LinkedIn may ask for an app with no other products on it for this API.
+2. **Products** tab: request **Community Management API** and fill in the access form. Wait for approval.
+3. Token generator (https://www.linkedin.com/developers/tools/oauth/token-generator): pick that app, tick `w_organization_social`, generate while logged in as a page admin, copy the token.
+4. GitHub repo > Settings > Secrets and variables > Actions:
+   - `LINKEDIN_ACCESS_TOKEN`: the token
+   - `LINKEDIN_AUTHOR`: `urn:li:organization:<number>`, where the number is in the page's admin URL (`linkedin.com/company/<number>/admin`)
+5. Run the workflow from the Actions tab once to check it.
 
-1. Create an app at https://www.linkedin.com/developers/apps. LinkedIn asks for a company page to link it to: pick the Reef Support page.
-2. On the app's **Products** tab add **Share on LinkedIn** and **Sign In with LinkedIn using OpenID Connect**. Both are self-serve and approved at once.
-3. On the **Auth** tab add `http://localhost:8765/callback` as an authorised redirect URL, and copy the client ID and secret.
-4. On your own computer, in this repo:
-   ```bash
-   LINKEDIN_CLIENT_ID=xxx LINKEDIN_CLIENT_SECRET=yyy npm run linkedin:auth
-   ```
-   Open the link it prints, allow access, and it prints `LINKEDIN_ACCESS_TOKEN` and `LINKEDIN_AUTHOR`.
-5. In GitHub: Settings > Secrets and variables > Actions > New repository secret. Add both values.
-6. Merge this into the default branch (currently `claude/gallant-archimedes-2ikih8`). Scheduled runs only happen there; if the default branch is renamed, update `branches:` in the workflow too.
+Until `LINKEDIN_AUTHOR` holds a company page, every run stops with an error and posts nothing.
 
-## Posting as the company page instead of your profile
-
-The steps above post from your personal profile. Posting as the Reef Support page needs the **Community Management API** product, which LinkedIn grants after a short review of the company (free, usually days to a few weeks). Once approved, run `npm run linkedin:auth -- --org` and set `LINKEDIN_AUTHOR` to `urn:li:organization:<id>`, where the id is the number in the page's admin URL. Nothing else changes.
+With a computer you can use `npm run linkedin:auth -- --org` instead of step 3 (needs `http://localhost:8765/callback` as a redirect URL on the app).
 
 ## Renewing the token
 
