@@ -41,13 +41,13 @@ if (PREVIEW) {
   process.exit(0);
 }
 
-const author = companyAuthor();
 const item = ONLY ? queue.find((i) => key(i) === ONLY) : queue.find((i) => i.date <= today);
 if (ONLY && !item) throw new Error(`${ONLY} is not in the calendar or was already posted.`);
 if (!item) {
   console.log(`Nothing due today (${today}). Next: ${queue[0] ? `${key(queue[0])} on ${queue[0].date}` : 'calendar finished'}.`);
   process.exit(0);
 }
+const author = companyAuthor(); // only checked once something is due, so quiet days need no setup
 if (item.date < today) console.log(`Note: ${key(item)} was planned for ${item.date} and is posted late, keeping the calendar order.`);
 if (item.checkBeforePosting && !ONLY) {
   console.error(`${key(item)} is marked CHECK BEFORE POSTING: ${item.checkBeforePosting}\nCheck the text in linkedin/transitions-lab/calendar.json, then post it from the Actions tab with "only" = ${key(item)}.`);
