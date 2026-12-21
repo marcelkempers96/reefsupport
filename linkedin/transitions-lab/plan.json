@@ -1,0 +1,461 @@
+[
+ {
+  "day": 1,
+  "date": "12 Jan 2027",
+  "captionDocId": "1A2RNV0sL8OHaMe00QaQFJWwxt-x55y23VK5fKLOKFuU",
+  "captionTitle": "Day 01 - Tue 12 Jan 2027 - CAPTION v4 - Launch all six reports (v13 design)",
+  "file": "00-launch-v13-carousel.pdf",
+  "fileId": "1_txai6lelKQTg7I0zHCvLEqamhNsxykh",
+  "fileSize": 909959
+ },
+ {
+  "day": 2,
+  "date": "13 Jan 2027",
+  "captionDocId": "1giBe7smehnCmgVoeAVz0rHFoRK_qJd97i9rZocdDPho",
+  "captionTitle": "Day 02 - Wed 13 Jan 2027 - CAPTION v2 - Report 03 Energy and Water (2025 data)",
+  "file": "03-energy-water-v8-carousel.pdf",
+  "fileId": "1okyE1TQyPZasyunsuOwXLpbLd-_3oISz",
+  "fileSize": 656095
+ },
+ {
+  "day": 3,
+  "date": "14 Jan 2027",
+  "captionDocId": "1sG8ZeTNBbmg2v6uWw-ik4Xs6scrQamTLSzmHtZVrwlo",
+  "captionTitle": "Day 03 - Thu 14 Jan 2027 - CAPTION v3 - Report 01 Industry and Materials (new titles)",
+  "file": "01-industry-v4-carousel.pdf",
+  "fileId": "1HeG75qsXpsQDgYv5TeK9JnNyiZxTr6Yr",
+  "fileSize": 721088
+ },
+ {
+  "day": 4,
+  "date": "15 Jan 2027",
+  "captionDocId": "1y_I7ZpOS2O1iq7FftY5ur1oZPVPxwkYhUO9HSH4MUhI",
+  "captionTitle": "Day 04 - Fri 15 Jan 2027 - CAPTION - Report 06 Finance",
+  "file": "06-finance-v3-carousel.pdf",
+  "fileId": "1UhHC0hmfKJQvYFj4vd0l02F8aF6kXYTR",
+  "fileSize": 642501
+ },
+ {
+  "day": 5,
+  "date": "18 Jan 2027",
+  "captionDocId": "14SaVRVoqiNjkoj21zST-NRrwUMdL21mri7_g3P4Z2gI",
+  "captionTitle": "Day 05 - Mon 18 Jan 2027 - CAPTION v3 - Report 02 E-Mobility and Transport (new titles, 2025 data)",
+  "file": "02-e-mobility-v5-carousel.pdf",
+  "fileId": "131HZ3PnNOj90AVJZkbgMFFVAlOH4MS62",
+  "fileSize": 643968
+ },
+ {
+  "day": 6,
+  "date": "19 Jan 2027",
+  "captionDocId": "1hTiZHNyLHmB_-_E4bwJlY-vpc169izCq9RV5jcTVmHU",
+  "captionTitle": "Day 06 - Tue 19 Jan 2027 - CAPTION - Report 05 AI and Digital",
+  "file": "05-ai-digital-v3-carousel.pdf",
+  "fileId": "1Wo6uVKHWMAThCHkS-UuKWQ1HQ0vnxV_z",
+  "fileSize": 686997
+ },
+ {
+  "day": 7,
+  "date": "20 Jan 2027",
+  "captionDocId": "1BX1ifaY0IZhpS7B5XUINrK2ZyZpZRbcd_VDiZaPFFiU",
+  "captionTitle": "Day 07 - Wed 20 Jan 2027 - CAPTION v3 - Report 04 Agriculture and Ecosystems (new titles)",
+  "file": "04-agriculture-v4-carousel.pdf",
+  "fileId": "1mrl1_Ko_j-TFnIKrnsCFbXMCICW_c_tw",
+  "fileSize": 715716
+ },
+ {
+  "day": 8,
+  "date": "21 Jan 2027",
+  "captionDocId": "1JfUxLT1riRPat7qaJKQftPWXAUPIuZXg1dKshTkBER8",
+  "captionTitle": "Day 08 - Thu 21 Jan 2027 - CAPTION - Internet S-curves",
+  "file": "05-1-internet-scurves.png",
+  "fileId": "1GfcvuVW6Lnj-pm5D5219NQcKp9Tv_ggM",
+  "fileSize": 146458
+ },
+ {
+  "day": 9,
+  "date": "22 Jan 2027",
+  "captionDocId": "1kT8lg06IOgJ1XtjLZ44DTs8u_2OVjVYLnk47cARdGyA",
+  "captionTitle": "Day 09 - Fri 22 Jan 2027 - CAPTION v3 - China and EU power per person (new titles)",
+  "file": "02-5-china-eu-power.png",
+  "fileId": "15jZD0NHuRVKdWJOmsw6lZxJvA5v6GzBq",
+  "fileSize": 157871
+ },
+ {
+  "day": 10,
+  "date": "25 Jan 2027",
+  "captionDocId": "1apaf6Pi9a3RKgMEqkeipKddPQ7RdHgSah-Y4ahySf9Y",
+  "captionTitle": "Day 10 - Mon 25 Jan 2027 - CAPTION - China wind and solar",
+  "file": "03-1-china-wind-solar.png",
+  "fileId": "1tsrcvgMt94g3GG-b7M0QDeW4vKwt6MVt",
+  "fileSize": 128057
+ },
+ {
+  "day": 11,
+  "date": "26 Jan 2027",
+  "captionDocId": "1gG1VT5CB0zGoTgNYruaV27WyPKoSKZd7J50WwdXvuL4",
+  "captionTitle": "Day 11 - Tue 26 Jan 2027 - CAPTION - Open AI models",
+  "file": "18-open-models.png",
+  "fileId": "1VTxQf45yZPbzImvHCPrPw3ANZJfAkzkI",
+  "fileSize": 153671
+ },
+ {
+  "day": 12,
+  "date": "27 Jan 2027",
+  "captionDocId": "12aWL1ubs0jdfoDMMRR5cCOKI0r2TJB_vzwltVN9QGnI",
+  "captionTitle": "Day 12 - Wed 27 Jan 2027 - CAPTION v3 - EV trade (new titles, 2025 data)",
+  "file": "08-ev-trade-v3-carousel.pdf",
+  "fileId": "1ChrV8rLYeJ8ld0oinBxBAZUX7do7RD6b",
+  "fileSize": 662882
+ },
+ {
+  "day": 13,
+  "date": "28 Jan 2027",
+  "captionDocId": "1u1wwaK5cFkKpI27lFAp58TTk230NKVA2Oyms8f4Dgcs",
+  "captionTitle": "Day 13 - Thu 28 Jan 2027 - CAPTION - Vietnam yields",
+  "file": "04-1-vietnam-yields.png",
+  "fileId": "1seYaP9iD6ZExifW3bVVlyVaeA4WO-Yl0",
+  "fileSize": 149167
+ },
+ {
+  "day": 14,
+  "date": "29 Jan 2027",
+  "captionDocId": "1svG1_ujjr3Se32fpJgrvnhq9WMt_JKvdHxNAkHJ5l6I",
+  "captionTitle": "Day 14 - Fri 29 Jan 2027 - CAPTION - Pakistan solar",
+  "file": "02-4-pakistan-solar-stick.png",
+  "fileId": "1a4Z6PbXl2r4VqDJ0Tto2da2hw29ycSt7",
+  "fileSize": 137406
+ },
+ {
+  "day": 15,
+  "date": "01 Feb 2027",
+  "captionDocId": "1oNJIZalVzTP6ei0e7Yr96H82WvepiHXzL8nKazTiu6I",
+  "captionTitle": "Day 15 - Mon 01 Feb 2027 - CAPTION - Vietnam and Pakistan exports",
+  "file": "01-1-vietnam-pakistan-exports.png",
+  "fileId": "1DXUO2Z6Y3Bh-Lrx_-ePj4TIisZhKIikn",
+  "fileSize": 144956
+ },
+ {
+  "day": 16,
+  "date": "02 Feb 2027",
+  "captionDocId": "1uWz11wIBwX_sgVYbp384ux0qPv1whJaTKTqala2xW8w",
+  "captionTitle": "Day 16 - Tue 02 Feb 2027 - CAPTION - Chile solar",
+  "file": "03-2-chile-solar.png",
+  "fileId": "1AQtGv95WVZcpgMafSDHnjnvaXsdGDkNB",
+  "fileSize": 134462
+ },
+ {
+  "day": 17,
+  "date": "03 Feb 2027",
+  "captionDocId": "1U8CBO5jeS30Bn7bH73RbZB5UrJ1aVcIy4VzsZ_E4L7c",
+  "captionTitle": "Day 17 - Wed 03 Feb 2027 - CAPTION - ICT exports",
+  "file": "05-2-ict-exports-hockey.png",
+  "fileId": "1bmrtbVFOurFRDW5zzm_DflgyppicnOS6",
+  "fileSize": 125054
+ },
+ {
+  "day": 18,
+  "date": "04 Feb 2027",
+  "captionDocId": "131VDrJPNnH6EFcGB3WYWrHKipQbB4CUCjAc7iMRTuYY",
+  "captionTitle": "Day 18 - Thu 04 Feb 2027 - CAPTION - Accounts in India",
+  "file": "06-1-account-india.png",
+  "fileId": "1vlT5aORdew0gN2EkrMTYTFDLOKG_cG0S",
+  "fileSize": 143481
+ },
+ {
+  "day": 19,
+  "date": "05 Feb 2027",
+  "captionDocId": "1oYoYOB2GbMxz0etGr3fzH9dp9zSPb-dnz3S_D0jQHps",
+  "captionTitle": "Day 19 - Fri 05 Feb 2027 - CAPTION v3 - China by province (new titles)",
+  "file": "07-china-provinces-v2-carousel.pdf",
+  "fileId": "1ByVyAEHnGof2KfnGTG_y9Js4X-QVyHPr",
+  "fileSize": 656720
+ },
+ {
+  "day": 20,
+  "date": "08 Feb 2027",
+  "captionDocId": "17gKme5qgXdGxaHf9GfFO94_P3ZSeQB6NFfQL3HP-Zpg",
+  "captionTitle": "Day 20 - Mon 08 Feb 2027 - CAPTION - Brazil yields and forest",
+  "file": "04-5-brazil-yield-forest.png",
+  "fileId": "1G-K0Z-rwCGZVopBIAWlf0q0r65t5vRLC",
+  "fileSize": 143676
+ },
+ {
+  "day": 21,
+  "date": "09 Feb 2027",
+  "captionDocId": "1I9g6bdiGfzYrCr9LPTA8k0-nqHpNRSXmJwHckaW2oxc",
+  "captionTitle": "Day 21 - Tue 09 Feb 2027 - CAPTION v2 - Oil per person (2025 data)",
+  "file": "02-1-oil-per-person-2025.png",
+  "fileId": "1gkm04_07U7dPi1TTh_e-Pfe8gftJhXtb",
+  "fileSize": 134336
+ },
+ {
+  "day": 22,
+  "date": "10 Feb 2027",
+  "captionDocId": "17ZhQTCkta-bcZj-Pap6eG0UjgVn_J1rqpUjBf8bRK1Y",
+  "captionTitle": "Day 22 - Wed 10 Feb 2027 - CAPTION - Vietnam and China industry",
+  "file": "01-2-vietnam-china-industry.png",
+  "fileId": "16VcMMoiE1S6NdQYVskJZ1mEc_aJ6NmUc",
+  "fileSize": 134779
+ },
+ {
+  "day": 23,
+  "date": "11 Feb 2027",
+  "captionDocId": "1rgfYqE1puyQbiDHe_AJB5SgXWq13cPLcw-0ul9qvzIs",
+  "captionTitle": "Day 23 - Thu 11 Feb 2027 - CAPTION - New electricity from the sun",
+  "file": "20-solar-growth.png",
+  "fileId": "1cPCtenFMYQZOTBtdLGEJvX0thtPvMl7y",
+  "fileSize": 122913
+ },
+ {
+  "day": 24,
+  "date": "12 Feb 2027",
+  "captionDocId": "1yCOIWKfIjLDNpP-U8FMOhUP92c3j1rqlVDJANWhuhKM",
+  "captionTitle": "Day 24 - Fri 12 Feb 2027 - CAPTION - Where AI compute goes",
+  "file": "19-ai-compute.png",
+  "fileId": "11JKwYZaVM2O0oJD33UGE8OS37bEdHEar",
+  "fileSize": 111064
+ },
+ {
+  "day": 25,
+  "date": "15 Feb 2027",
+  "captionDocId": "1aYT3G26ndUfaRuJ4C2Lyi3jse-u15f-E-e1PJx1di-c",
+  "captionTitle": "Day 25 - Mon 15 Feb 2027 - CAPTION - Remittances in Tajikistan",
+  "file": "06-2-remittances-tajikistan.png",
+  "fileId": "1QTyLIsDUWIsH_40SQgqY-oXYWYmd2IWT",
+  "fileSize": 159795
+ },
+ {
+  "day": 26,
+  "date": "16 Feb 2027",
+  "captionDocId": "1Fs6V5-MxI8rM9422duD7a2JGQ_Tc7GrdZMkIv-4W4sk",
+  "captionTitle": "Day 26 - Tue 16 Feb 2027 - CAPTION v3 - Strata, mine waste from space (new titles)",
+  "file": "11-strata-v2-carousel.pdf",
+  "fileId": "1V4TjK9dHYaaODXdPjikw3hukx_ral4AG",
+  "fileSize": 570303
+ },
+ {
+  "day": 27,
+  "date": "17 Feb 2027",
+  "captionDocId": "1x4dV8A2or0QczL_2lD8L4VHwn5lK5dh8jfquNwJxLcc",
+  "captionTitle": "Day 27 - Wed 17 Feb 2027 - CAPTION v3 - Asia and Africa since 2010 (new titles)",
+  "file": "10-asia-shift-v2-carousel.pdf",
+  "fileId": "1BbGMPqgkMGFuvmemhN90PO-TyV6c46PH",
+  "fileSize": 560383
+ },
+ {
+  "day": 28,
+  "date": "18 Feb 2027",
+  "captionDocId": "1-QKiN0juaTvT4gQZS-gu-WArGIhzggbK9C2x7S6PTzg",
+  "captionTitle": "Day 28 - Thu 18 Feb 2027 - CAPTION - Asia farm jobs",
+  "file": "04-3-asia-farm-jobs.png",
+  "fileId": "1JXBwSGLzlCVF8YLpbNuGJ_xh9cdfEYMt",
+  "fileSize": 159689
+ },
+ {
+  "day": 29,
+  "date": "19 Feb 2027",
+  "captionDocId": "1soEMi7RxmK8nVXf4Badmo223Nz_dtCjxElyKWBHb25g",
+  "captionTitle": "Day 29 - Fri 19 Feb 2027 - CAPTION - Caribbean oil power",
+  "file": "03-3-caribbean-oil-power.png",
+  "fileId": "1LlIqFpcSfkpURo1V0iyh3TRQEWetfjZO",
+  "fileSize": 137274
+ },
+ {
+  "day": 30,
+  "date": "22 Feb 2027",
+  "captionDocId": "16LRSyckTwTJB3VVgMTM-bmHz1m6bcUd-HaNUqD3cNEY",
+  "captionTitle": "Day 30 - Mon 22 Feb 2027 - CAPTION - R&D in Korea",
+  "file": "05-3-rd-korea.png",
+  "fileId": "1Cf_Jhbzm1YISX2IgA1tIWo4fK3ab35ZZ",
+  "fileSize": 144526
+ },
+ {
+  "day": 31,
+  "date": "23 Feb 2027",
+  "captionDocId": "14L1ZbfiLqn0elnsYti-s01yMhiwjepVY35cshsmvVR0",
+  "captionTitle": "Day 31 - Tue 23 Feb 2027 - CAPTION v3 - Vietnam and Nigeria (new titles)",
+  "file": "15-vietnam-nigeria.png",
+  "fileId": "1qh9N56ck6sktn4OGdBM75xDFFJm3nIuG",
+  "fileSize": 143687
+ },
+ {
+  "day": 32,
+  "date": "24 Feb 2027",
+  "captionDocId": "1YZmIQpU_MxgRnRq1dwfA3x2KHqsnkV8DQopQDmAbdj8",
+  "captionTitle": "Day 32 - Wed 24 Feb 2027 - CAPTION - Brazil real interest rate",
+  "file": "06-3-brazil-real-rate.png",
+  "fileId": "17ujt9SCnrVy9XNSREKuEgbBDMKNBTGy6",
+  "fileSize": 135532
+ },
+ {
+  "day": 33,
+  "date": "25 Feb 2027",
+  "captionDocId": "1Sw3QWnxs_ywDXZMuxyAjJ4DED-2Zd6a-x2GVrfBEUjw",
+  "captionTitle": "Day 33 - Thu 25 Feb 2027 - CAPTION - China makes most",
+  "file": "01-3-china-makes-most.png",
+  "fileId": "1cnp0v96g5B2z-hWBgihn7AUVQOP1fnH8",
+  "fileSize": 144614
+ },
+ {
+  "day": 34,
+  "date": "26 Feb 2027",
+  "captionDocId": "17KGPh9nh3j2lfnHxXU566Y4WBzM_5rHCVggNOnKX50Y",
+  "captionTitle": "Day 34 - Fri 26 Feb 2027 - CAPTION - China solar",
+  "file": "02-2-china-solar-stick.png",
+  "fileId": "1cKiZU0Baqck2RN5lCJftmdRC3gZMdcuv",
+  "fileSize": 123355
+ },
+ {
+  "day": 35,
+  "date": "01 Mar 2027",
+  "captionDocId": "1E_TVuoCbE1hMl2JcDvML9AHxlnQes1GpLR1k52yg0iY",
+  "captionTitle": "Day 35 - Mon 01 Mar 2027 - CAPTION - Who lives without electricity",
+  "file": "14-power-scissors-2024.png",
+  "fileId": "1K3haTg6T3lkoOeLf4BKWTOpASUoE5ppX",
+  "fileSize": 137879
+ },
+ {
+  "day": 36,
+  "date": "02 Mar 2027",
+  "captionDocId": "1XjIhj0s9gtvRq_Ui1_dBS271xyy3f5Im4_UXM_Gi4eM",
+  "captionTitle": "Day 36 - Tue 02 Mar 2027 - CAPTION v3 - Phones from Guangdong (new titles)",
+  "file": "13-china-phones.png",
+  "fileId": "14E2uWljz4LJpd0x5glatmvRLb-WLv4RP",
+  "fileSize": 144864
+ },
+ {
+  "day": 37,
+  "date": "03 Mar 2027",
+  "captionDocId": "1zep37WMBXbMNdbz7h6ISEZ_82HCF3kosVJzh5FGY5Cc",
+  "captionTitle": "Day 37 - Wed 03 Mar 2027 - CAPTION - Fertiliser",
+  "file": "04-2-fertiliser.png",
+  "fileId": "1SUl4JtfrR9Ag9KZaOXBciDNM84HOvKiL",
+  "fileSize": 156926
+ },
+ {
+  "day": 38,
+  "date": "04 Mar 2027",
+  "captionDocId": "1Er5PEYdQLjfQVKPC345GU-kBDLSQtZeBkbCF_fvkLHA",
+  "captionTitle": "Day 38 - Thu 04 Mar 2027 - CAPTION - Indonesia cooking",
+  "file": "03-4-indonesia-cooking.png",
+  "fileId": "1FKjgUlXgJULLZELHIDklPGOPg3jwKwjI",
+  "fileSize": 168431
+ },
+ {
+  "day": 39,
+  "date": "05 Mar 2027",
+  "captionDocId": "1ilzEsEu_iW3lXuQ1V0kWyEQDExthdu8EQU1n6B-AgTY",
+  "captionTitle": "Day 39 - Fri 05 Mar 2027 - CAPTION v3 - Green Revolution (new titles)",
+  "file": "16-yields-fan-2024.png",
+  "fileId": "1KKs6hdW89YmVroLmvxI0t0N-3u8pY7CF",
+  "fileSize": 150175
+ },
+ {
+  "day": 40,
+  "date": "08 Mar 2027",
+  "captionDocId": "1rP1KB7kPtEArlXMYqxsWc3xFG2fJPzoubuLjFEX2ljI",
+  "captionTitle": "Day 40 - Mon 08 Mar 2027 - CAPTION - Caribbean phones",
+  "file": "05-4-caribbean-phones.png",
+  "fileId": "1t1HQ63_EcuQ2WcOdvgHvVOqeOMfIM16y",
+  "fileSize": 148283
+ },
+ {
+  "day": 41,
+  "date": "09 Mar 2027",
+  "captionDocId": "1RbpLrOmQl1TCwDiPM7wKzwnRSPsfFDMzDDu6ZxrmZF4",
+  "captionTitle": "Day 41 - Tue 09 Mar 2027 - CAPTION - China credit",
+  "file": "06-4-china-credit.png",
+  "fileId": "1ea7SA-LEJsOYG-yyF1Z9FSylyaQRB7_W",
+  "fileSize": 155919
+ },
+ {
+  "day": 42,
+  "date": "10 Mar 2027",
+  "captionDocId": "10w-2kQPvpJ0Gd_8Z3S5Td_SuVXwnQkXToDsVn4C1O3w",
+  "captionTitle": "Day 42 - Wed 10 Mar 2027 - CAPTION - R&D spending rank",
+  "file": "01-4-rd-spending-rank.png",
+  "fileId": "1zTU-iIO6AHkaQmSpIcIXDQhXcDZfHBkL",
+  "fileSize": 137225
+ },
+ {
+  "day": 43,
+  "date": "11 Mar 2027",
+  "captionDocId": "1yiDGH-n4iGzVYaTVeztPsUvy0gjQgzZddl0RwVy1r_w",
+  "captionTitle": "Day 43 - Thu 11 Mar 2027 - CAPTION - The real M-Pesa story",
+  "file": "12-mpesa-carousel.pdf",
+  "fileId": "1svsiQyTeJxJHm3eKGnFyJg9EZFNugBJn",
+  "fileSize": 576794
+ },
+ {
+  "day": 44,
+  "date": "12 Mar 2027",
+  "captionDocId": "1-C6g5wuIUsP170giDvLfGozdTod8gvFt-qBluiO0cpA",
+  "captionTitle": "Day 44 - Fri 12 Mar 2027 - CAPTION v2 - Island and mainland grids (2025 data)",
+  "file": "02-3-grid-islands-mainland-2025.png",
+  "fileId": "1LxZOQg0ER3FthG9xMDRXBGwS7_5bC7pU",
+  "fileSize": 148013
+ },
+ {
+  "day": 45,
+  "date": "15 Mar 2027",
+  "captionDocId": "1U_YRFJG3AuzvpxGQS0CYAZunKzBDCAL0CCL0v62oNOg",
+  "captionTitle": "Day 45 - Mon 15 Mar 2027 - CAPTION v3 - Who makes the worlds goods (new titles)",
+  "file": "09-who-makes-v2-carousel.pdf",
+  "fileId": "1KuaD3aFMGuaGJwdPPbTc9CI-m_5ONNd-",
+  "fileSize": 563073
+ },
+ {
+  "day": 46,
+  "date": "16 Mar 2027",
+  "captionDocId": "1wNtjqmxqR8a_6Is1N1rO0bxCOIq546iSYLBiZcHCPIU",
+  "captionTitle": "Day 46 - Tue 16 Mar 2027 - CAPTION v2 - Palm oil and CO2 (2025 data)",
+  "file": "04-4-palm-co2-2025.png",
+  "fileId": "1Ez0ZDTV88uD5eE_uBfu-4kJ8OesRFsOE",
+  "fileSize": 172797
+ },
+ {
+  "day": 47,
+  "date": "17 Mar 2027",
+  "captionDocId": "1ZbaWFska9Sp-1MK-PZNdAxQNc7cNmoWuC7X6ktfavkg",
+  "captionTitle": "Day 47 - Wed 17 Mar 2027 - CAPTION - Money on the phone",
+  "file": "17-money-phone.png",
+  "fileId": "1yojMBQgWlYWonx-R22QZ3nd0I7xo1Qel",
+  "fileSize": 135232
+ },
+ {
+  "day": 48,
+  "date": "18 Mar 2027",
+  "captionDocId": "1eh6oXol83aIXpmKl_PbL5FG4vz2WSFbfAFEYTdOHlxY",
+  "captionTitle": "Day 48 - Thu 18 Mar 2027 - CAPTION - Water stress",
+  "file": "03-5-water-stress.png",
+  "fileId": "1De0B66QVmiZS8HkqdvQPl4VB7a8klXVB",
+  "fileSize": 143601
+ },
+ {
+  "day": 49,
+  "date": "19 Mar 2027",
+  "captionDocId": "1dRhLP34e_tq_apkH16Z_T6gU45w3bhfTswjQgXdT2vc",
+  "captionTitle": "Day 49 - Fri 19 Mar 2027 - CAPTION - Broadband in China",
+  "file": "05-5-broadband-china.png",
+  "fileId": "1_L9Ra6llL-2ORL2R-YzjFYOO-MVMVPdJ",
+  "fileSize": 124832
+ },
+ {
+  "day": 50,
+  "date": "22 Mar 2027",
+  "captionDocId": "1jwF_tysBwaqven3S9LxULEWhRkee3F2Y4Y6ocKt40Mg",
+  "captionTitle": "Day 50 - Mon 22 Mar 2027 - CAPTION - Bank branch cliff",
+  "file": "06-5-branch-cliff.png",
+  "fileId": "1b-4RsOG2-0Z2xYzVRdSNn6fgxb4N2t73",
+  "fileSize": 130838
+ },
+ {
+  "day": 51,
+  "date": "23 Mar 2027",
+  "captionDocId": "15UXlwcVlcdAGC_EODDWsLJ8BeHsENYqtlFR-gE0Tr_k",
+  "captionTitle": "Day 51 - Tue 23 Mar 2027 - CAPTION - High-tech ladder",
+  "file": "01-5-high-tech-ladder.png",
+  "fileId": "15Gzh-Z9Xdym7hD9hPL7OsScVkQJxagkt",
+  "fileSize": 148777
+ }
+]

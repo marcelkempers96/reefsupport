@@ -1,13 +1,10 @@
-name: LinkedIn auto-post
+name: LinkedIn Reef Support posts (manual)
 
 # Posts the next unposted insight or project to LinkedIn, one per run.
 # Setup: scripts/linkedin/README.md. Runs only from the default branch.
+# Manual only: LINKEDIN_AUTHOR now points at the Transitions Lab page, so Reef Support
+# content must not post on a schedule. Re-add a schedule only with its own page and token.
 on:
-  schedule:
-    - cron: '37 8 * * 2,4' # Tuesday and Thursday, 09:37 Amsterdam winter time
-  push:
-    branches: [claude/gallant-archimedes-2ikih8] # the repository's default branch
-    paths: ['src/content/insights/**', 'scripts/linkedin/extra.json']
   workflow_dispatch:
     inputs:
       only:
