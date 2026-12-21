@@ -1,0 +1,44 @@
+name: LinkedIn Transitions Lab calendar
+
+# Posts the next due item of linkedin/transitions-lab/calendar.json to the
+# Transitions Lab company page at 09:00 Amsterdam time on weekdays.
+# Setup: scripts/linkedin/README.md. Runs only from the default branch.
+on:
+  schedule:
+    - cron: '35 7 * * 1-5' # starts 08:35 CET; the script waits until 09:00
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Post one day now, e.g. day-11 (also approves a CHECK BEFORE POSTING day). Leave empty for the next due day.'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: linkedin
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Post to LinkedIn
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_AUTHOR: ${{ secrets.LINKEDIN_AUTHOR }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          if [ -n "$ONLY" ]; then node scripts/linkedin/calendar.mjs --only "$ONLY"; else node scripts/linkedin/calendar.mjs --wait-until 09:00; fi
+      - name: Record what was posted
+        if: always()
+        run: |
+          git config user.name "linkedin-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add linkedin/transitions-lab/posted.json
+          git diff --cached --quiet || (git commit -m "LinkedIn: record Transitions Lab post [skip ci]" && git pull --rebase -q && git push)

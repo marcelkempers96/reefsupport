@@ -1,5 +1,20 @@
 # LinkedIn auto-poster
 
+## Transitions Lab posting calendar
+
+`.github/workflows/transitions-lab-linkedin.yml` posts the 51-day calendar from the Drive folder "00 POSTING CALENDAR - from Tue 12 Jan 2027" to the Transitions Lab company page, one post at 09:00 Amsterdam time every weekday from Tuesday 12 January 2027.
+
+- `linkedin/transitions-lab/calendar.json`: one entry per day (date, caption text, media file, first comment). Edit the text here to change a post.
+- `linkedin/transitions-lab/media/`: the carousel PDFs (posted as document posts) and chart PNGs (image posts), the versions named in the Drive overview v3.
+- `linkedin/transitions-lab/captions-raw/` and `plan.json`: the caption docs as copied from Drive, and the day-to-file mapping. `node scripts/linkedin/build-calendar.mjs` rebuilds `calendar.json` from them (this overwrites hand edits in `calendar.json`).
+- Where a caption says the link is in the first comment, the post body keeps that sentence and the bot adds the link as the first comment from the page. If the caption gives no URL, the report PDF for that report is used.
+- If a run is missed, the next run posts the oldest unposted day, so the order never changes.
+- Day 11 has a CHECK BEFORE POSTING note in Drive. The bot stops on that day and the run fails, so GitHub emails you. Check the text, then go to Actions > LinkedIn Transitions Lab calendar > Run workflow with `only` = `day-11`.
+- `node scripts/linkedin/calendar.mjs --preview` shows every queued post.
+- The calendar is a copy of Drive as of 21 December 2026. Later edits in Drive are not picked up until the copy is refreshed.
+
+## Reef Support content
+
 Posts everything published on reef.support to a LinkedIn company page, one post per run, through LinkedIn's official API. It is free: the LinkedIn API costs nothing and the GitHub Action takes a few seconds per run. It does not use browser automation or scraping, which break LinkedIn's terms and get accounts restricted.
 
 ## What it posts, in this order
