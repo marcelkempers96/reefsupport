@@ -11,8 +11,8 @@
 //   node scripts/linkedin/post.mjs --only <key>   publish one given item (e.g. project:coral-ai)
 //
 // Environment (see scripts/linkedin/README.md):
-//   LINKEDIN_ACCESS_TOKEN  OAuth token with w_member_social or w_organization_social
-//   LINKEDIN_AUTHOR        urn:li:person:<id> or urn:li:organization:<id>
+//   LINKEDIN_ACCESS_TOKEN  OAuth token with w_organization_social, from an admin of that page
+//   LINKEDIN_AUTHOR        urn:li:organization:<id> of the company page (personal profiles are refused)
 //   LINKEDIN_VERSION       optional API version YYYYMM (default: two months ago)
 //   LINKEDIN_SKIP_LIVE_CHECK=1  post even if the page is not live on reef.support yet
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
@@ -182,17 +182,18 @@ async function uploadImage(file, author) {
   return value.image;
 }
 
-// Without LINKEDIN_AUTHOR, post as the person the token belongs to (needs the openid and profile scopes).
-async function resolveAuthor() {
-  if (process.env.LINKEDIN_AUTHOR) return process.env.LINKEDIN_AUTHOR;
-  const res = await fetch('https://api.linkedin.com/v2/userinfo', { headers: { Authorization: `Bearer ${process.env.LINKEDIN_ACCESS_TOKEN}` } });
-  if (!res.ok) await fail(res, 'Looking up the token owner (tick openid and profile when generating the token, or set LINKEDIN_AUTHOR)');
-  return `urn:li:person:${(await res.json()).sub}`;
+// Posts go to a company page only (owner instruction, Dec 2026): never to a personal profile.
+function resolveAuthor() {
+  const author = process.env.LINKEDIN_AUTHOR || '';
+  if (!/^urn:li:organization:\d+$/.test(author)) {
+    throw new Error('LINKEDIN_AUTHOR must be the company page, as urn:li:organization:<number>. The bot never posts to a personal profile (see scripts/linkedin/README.md).');
+  }
+  return author;
 }
 
 async function publish(item) {
   if (!process.env.LINKEDIN_ACCESS_TOKEN) throw new Error('Set the LINKEDIN_ACCESS_TOKEN secret (see scripts/linkedin/README.md).');
-  const author = await resolveAuthor();
+  const author = resolveAuthor();
   const post = {
     author,
     commentary: commentary(item),
@@ -244,6 +245,7 @@ if (PREVIEW) {
   process.exit(0);
 }
 
+resolveAuthor(); // stop before anything else if the target is not a company page
 const candidates = ONLY ? queue.filter((i) => i.key === ONLY) : queue;
 if (ONLY && !candidates.length) throw new Error(`${ONLY} is not in the queue (unknown key, or already posted).`);
 
