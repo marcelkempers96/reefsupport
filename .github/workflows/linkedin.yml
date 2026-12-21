@@ -1,0 +1,44 @@
+name: LinkedIn auto-post
+
+# Posts the next unposted insight or project to LinkedIn, one per run.
+# Setup: scripts/linkedin/README.md. Runs only from the default branch.
+on:
+  schedule:
+    - cron: '37 8 * * 2,4' # Tuesday and Thursday, 09:37 Amsterdam winter time
+  push:
+    branches: [claude/gallant-archimedes-2ikih8] # the repository's default branch
+    paths: ['src/content/insights/**', 'scripts/linkedin/extra.json']
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Post one item now, e.g. project:coral-ai (leave empty for the next in the queue)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: linkedin
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Post to LinkedIn
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_AUTHOR: ${{ secrets.LINKEDIN_AUTHOR }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          if [ -n "$ONLY" ]; then node scripts/linkedin/post.mjs --only "$ONLY"; else node scripts/linkedin/post.mjs; fi
+      - name: Record what was posted
+        run: |
+          git config user.name "linkedin-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add scripts/linkedin/posted.json
+          git diff --cached --quiet || (git commit -m "LinkedIn: record post [skip ci]" && git push)
