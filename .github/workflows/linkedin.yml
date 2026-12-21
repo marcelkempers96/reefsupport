@@ -6,7 +6,7 @@ on:
   schedule:
     - cron: '37 8 * * 2,4' # Tuesday and Thursday, 09:37 Amsterdam winter time
   push:
-    branches: [main]
+    branches: [claude/gallant-archimedes-2ikih8] # the repository's default branch
     paths: ['src/content/insights/**', 'scripts/linkedin/extra.json']
   workflow_dispatch:
     inputs:

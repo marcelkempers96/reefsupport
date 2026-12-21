@@ -15,7 +15,7 @@ Before posting, the text is checked against the accuracy rules in `CLAUDE.md` (r
 ## When it posts
 
 - Tuesday and Thursday at 08:37 UTC (`.github/workflows/linkedin.yml`)
-- Right after a new insight or `extra.json` change lands on `main`
+- Right after a new insight or `extra.json` change lands on the default branch
 - Whenever you press "Run workflow" on the Actions tab (optionally with one key such as `project:coral-ai`)
 
 See the queue without posting anything: `npm run linkedin:preview`
@@ -26,7 +26,7 @@ See the queue without posting anything: `npm run linkedin:preview`
 2. Products tab: request **Share on LinkedIn** and **Sign In with LinkedIn using OpenID Connect**.
 3. Open https://www.linkedin.com/developers/tools/oauth/token-generator, pick the app, tick `openid`, `profile` and `w_member_social`, generate, and copy the token.
 4. GitHub repo > Settings > Secrets and variables > Actions > New repository secret: name `LINKEDIN_ACCESS_TOKEN`, value the token. `LINKEDIN_AUTHOR` is optional: without it the bot posts as the person who owns the token.
-5. Merge to `main`.
+5. Merge into the default branch (currently `claude/gallant-archimedes-2ikih8`).
 
 ## One-time setup with a computer (about 15 minutes)
 
@@ -39,7 +39,7 @@ See the queue without posting anything: `npm run linkedin:preview`
    ```
    Open the link it prints, allow access, and it prints `LINKEDIN_ACCESS_TOKEN` and `LINKEDIN_AUTHOR`.
 5. In GitHub: Settings > Secrets and variables > Actions > New repository secret. Add both values.
-6. Merge this to `main`. Scheduled runs only happen on the default branch.
+6. Merge this into the default branch (currently `claude/gallant-archimedes-2ikih8`). Scheduled runs only happen there; if the default branch is renamed, update `branches:` in the workflow too.
 
 ## Posting as the company page instead of your profile
 
